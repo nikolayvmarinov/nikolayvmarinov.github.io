@@ -8,24 +8,27 @@ image: /images/research.png
 {% include base_path %}
 {% include toc %}
 
-## Democratic resilience
+## Democracy  
 
-* Does Machine Voting Strengthen Electoral Integrity?
-  * [click to download file with geo-coded voting sections in Bulgaria 8.1 Mb](/files/all_set.gpkg)
-  * [click for a map of voting sections in Bulgaria with employment levels](/files/employment_map.html)
-* Cities and Democracy
-* Securing Electoral Integrity Against the Threat of Foreign information manipulation and interference operations (FIMIs) 
+* **The Effect of Knowing the Winner on the Study of Democracy**
 
+  Scholars often assess electoral integrity after election results are known. Could knowing who won influence their assessments of the fairness of the election? This project investigates hindsight bias among expert coders through conjoint experiments that randomize access to election outcomes. It also develops practical solutions for improving the reliability of democracy measures, including pre-election data collection, clearer coding rules, and automated analysis of pre-election texts.
 
-## Measurement 
+* **City Limits: Urban Opposition, Nested Games and the Boundaries of Democratic Backsliding in Central and Eastern Europe
 
-* Democracy in the Bayesian Rearview Mirror: Detecting and Removing Bias with Experiments and Text Analysis
+  This project examines conflicts between autocratizing national governments and opposition-led local government in Poland, Hungary, Turkey, and Serbia. We develop a theory distinguishing four potential outcomes in the interaction between an overweening autocratizing center and a democratic local mayor: elimination, constriction, co-optation, and cohabitation. We investigate how local resistance, through pushback, protest, litigation, interacts with international institutions such as the EU, to generate the four outcomes in a strategic game. The project aims to demonstrate how opposition-controlled cities can preserve political competition and democracy at the national level.
 
-##  Authoritarianism
+## The International Community and Democratization 
 
-* Two new projects ask   
-  * how authoritarian regimes manage bad news and react to disasters,
-  * how architectural features connect to authoritarianism
+* **Securing Electoral Integrity Against the Threat of Foreign information manipulation and interference operations (FIMIs)**
+
+Foreign information manipulation interventions (FIMIs), aggravate political polarization. Those who benefit from foreign support may be seen as morally compromised, foreign-aligned ``traitors''.  The resulting sense of unfairness fuels demand for restrictive measures—banning opponents, labeling parties as foreign agents, or tightening media controls—that weaken democratic norms. We argue that the public’s preferred remedies depend on institutional strength: voters in strong-institution settings trust domestic authorities to investigate and punish, whereas those in weaker settings prefer transparent information provision and look more favorably on international actors as interveners to remedy the problem. We propose to test these claims through pre-registered survey experiments in four strategically chosen cases that vary in institutional quality and exposure to FIMI threats: Sweden, Moldova, the United States, and Italy. 
+
+## Autocracy
+
+* **Archpower
+
+After World War II many European cities lay in ruins. Both democratic and autocratic governments had to decide how to rebuild them. The most revealing choices concerned the central areas. Democracies and autocracies exercise power differently, and these differences should be visible in the layout of plazas, buildings, markets, and the overall scale of the city centre. The project will compare the postwar reconstruction of six cities, examine how regime type influenced those choices, and use simple visual experiments to test how different spatial designs affect trust, feelings of safety, attention, and everyday social behavior. 
 
 ![Research](/images/research.png)
 
