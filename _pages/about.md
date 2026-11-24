@@ -14,4 +14,9 @@ Before joining the University of Gothenburg, I held positions at the University 
 
 At Gothenburg, I teach democratization, institutional development, and data science. I am a public intellectual in my home town Varna.
 
+## Election Maps
 
+Here are some interactive maps I have created showing the geographic distribution of votes by precinct in the 2026 Bulgarian presidential election:
+
+- [Vote share: Gyurov vs. Yotova – First Round]( /files/vote_comparison1.html)
+- [Vote share: Gyurov vs. Yotova – Runoff]( /files/vote_comparison.html)
