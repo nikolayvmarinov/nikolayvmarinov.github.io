@@ -14,6 +14,10 @@ image: /images/research.png
 
   Scholars often assess electoral integrity after election results are known. Could knowing who won influence their assessments of the fairness of the election? This project investigates hindsight bias among expert coders through conjoint experiments that randomize access to election outcomes. It also develops practical solutions for improving the reliability of democracy measures, including pre-election data collection, clearer coding rules, and automated analysis of pre-election texts.
 
+* **Does Machine Voting Strengthen Electoral Integrity?**
+
+  Despite rapid advances in digitalization and automation, we still know surprisingly little about how the introduction of new electoral technologies—such as electronic voting machines—affects electoral integrity. This project centers on Bulgaria's experience with machine voting. It combines advanced statistical methods, novel data sources, and in-depth case material to estimate the causal effects of electronic voting machines on a range of indicators of electoral integrity, including voter turnout, invalid ballots, audit outcomes, trust and citizens' reported experiences of vote buying.
+
 * **City Limits: Urban Opposition, Nested Games and the Boundaries of Democratic Backsliding in Central and Eastern Europe**
 
   This project examines conflicts between autocratizing national governments and opposition-led local government in Poland, Hungary, Turkey, and Serbia. We develop a theory distinguishing four potential outcomes in the interaction between an overweening autocratizing center and a democratic local mayor: elimination, constriction, co-optation, and cohabitation. We investigate how local resistance, through pushback, protest, litigation, interacts with international institutions such as the EU, to generate the four outcomes in a strategic game. The project aims to demonstrate how opposition-controlled cities can preserve political competition and democracy at the national level.
