@@ -31,9 +31,9 @@ image: /images/research.png
 
 ## Autocracy
 
-* **Arcpower**
+* **Arcpower: War, Regime Change and the Remaking of European Downtowns, 1930–2030**
 
-  After World War II many European cities lay in ruins. Both democratic and autocratic governments had to decide how to rebuild them. The most revealing choices concerned the central areas. Democracies and autocracies exercise power differently, and these differences should be visible in the layout of plazas, buildings, markets, and the overall scale of the city centre. The project will compare the postwar reconstruction of six cities, examine how regime type influenced those choices, and use simple visual experiments to test how different spatial designs affect trust, feelings of safety, attention, and everyday social behavior. 
+  After World War II many European cities lay in ruins. Both democratic and autocratic governments had to decide how to rebuild them. The project will compare the postwar reconstruction of four cities - London, Berlin, Warsaw and Sofia, examine how regime change influenced what happened to downtowns. The project looks at downtowns as public spaces, symbolic timeshelters and arenas for wealth redistribution. Postwar strategies are compared to different choices made after democratization.
 
 ![Research](/images/research.png)
 
