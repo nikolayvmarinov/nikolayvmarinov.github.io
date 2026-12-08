@@ -33,7 +33,7 @@ image: /images/research.png
 
 * **Arcpower: War, Regime Change and the Remaking of European Downtowns, 1930–2030**
 
-  After World War II many European cities lay in ruins. Both democratic and autocratic governments had to decide how to rebuild them. The project will compare the postwar reconstruction of four cities - London, Berlin, Warsaw and Sofia, examine how regime change influenced what happened to downtowns. The project looks at downtowns as public spaces, symbolic timeshelters and arenas for wealth redistribution. Postwar strategies are compared to different choices made after democratization.
+  After World War II many European cities lay in ruins. Both democratic and autocratic governments had to decide how to rebuild them. The project will compare the postwar reconstruction of four cities - London, Berlin, Warsaw and Sofia. We will examine how regime change and war influenced what happened to downtowns by comparing across three periods, the 1930s, the 1970s and the 2020s. We conceptualize downtowns as people's places, timeshelters and elite enclaves. Research questions include the balance between government functions and people's everyday lives, the types of memories preserved or destroyed and elite replacement and weath redistribution.
 
 ![Research](/images/research.png)
 
